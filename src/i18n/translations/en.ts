@@ -49,7 +49,7 @@ export interface Translations {
   gallery: { tagline: string; title: string; description: string; filterAll: string; projects: ProjectItem[] };
   craftmenship: { tagline: string; title: string; description: string; works: CraftmenshipWork[] };
   testimonials: { tagline: string; title: string; description: string; items: TestimonialItem[] };
-  contact: { tagline: string; title: string; description: string; nameLabel: string; namePlaceholder: string; emailLabel: string; emailPlaceholder: string; messageLabel: string; messagePlaceholder: string; submit: string };
+  contact: { tagline: string; title: string; description: string; nameLabel: string; namePlaceholder: string; emailLabel: string; emailPlaceholder: string; messageLabel: string; messagePlaceholder: string; submit: string; sending: string; sent: string; error: string };
   footer: { tagline: string; quickLinks: string; ourServices: string; contactTitle: string; servicesList: string[]; contactInfo: { email: string; phone: string; address: string }; copyright: string; privacyPolicy: string; termsOfService: string };
 }
 
@@ -222,6 +222,9 @@ const en: Translations = {
     messageLabel: "Message",
     messagePlaceholder: "Tell us about your project...",
     submit: "Request Consultation",
+    sending: "Sending...",
+    sent: "Thank you. Your message has been sent.",
+    error: "Your message could not be sent. Please try again in a little while.",
   },
 
   footer: {

@@ -67,7 +67,13 @@ npm run dev        # development server on http://localhost:3000
 npm run build      # production build
 ```
 
-The contact form does not send anything yet: submitting it is a no-op until a form backend is connected.
+The contact form sends through [Static Forms](https://www.staticforms.dev/). Create a key for the inbox that should receive enquiries and set it before building, in `.env.local` or in the hosting settings:
+
+```sh
+NEXT_PUBLIC_STATICFORMS_KEY=...
+```
+
+Without the key the form tells visitors that their message was not sent.
 
 ## Project structure
 

@@ -159,6 +159,11 @@ const frManual: DeepPartial<Translations> = {
       }
     ],
   },
+  contact: {
+    sending: "Envoi en cours...",
+    sent: "Merci. Votre message a bien été envoyé.",
+    error: "Votre message n'a pas pu être envoyé. Veuillez réessayer un peu plus tard."
+  },
   footer: {
     tagline: "Conception et réalisation. Quand une vision experte rencontre une exécution irréprochable."
   }
